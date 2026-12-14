@@ -1,0 +1,7 @@
+AI USE DISCLOSURE - CHEM 13 Asynchronous Activity No. 4 "Build It, Read It"
+Student: Earl Denver B. Imperial, BSChE 2A, Bicol University
+
+Tools used
+1. DOE Workbench (offline HTML application, version 1.1) was used for all designs, analyses, diagnostics, figures, saved projects (.doe.json) and reports.
+   Citation: Barajas, J. R. B. (2026). DOE Workbench (Version 1.1) [Offline HTML application]. Course software for CHEM 13 - Organic Chemistry (Lecture), Bicol University.
+2. Claude (Anthropic AI assistant) was used for fact checking information. 
